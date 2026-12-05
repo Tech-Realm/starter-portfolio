@@ -1,0 +1,51 @@
+version: 1
+kind: project
+code:
+  - id: tokens
+    path: assets/nova.css
+    symbol: bg
+    lines: [26, 39]
+    sha256: 6c0719d99d22f90a39fee79585927e5ef9d7ac242269fc25b935a097127532fa
+    role: config
+  - id: dot-field
+    path: assets/dotfield.js
+    symbol: mountDotField
+    lines: [11, 81]
+    sha256: 524cb3cf5d259b3db61b30045aff8673dd1ac92a3aa2108987f2c906294619b8
+    role: renders
+  - id: project-filter
+    path: assets/main.js
+    symbol: filterProjects
+    lines: [21, 32]
+    sha256: 6b285b65f4f9e57f1981fc1ca6bb38b69dc9a9df7d20584b67fab395fd4b4827
+    role: mutates
+  - id: project-card
+    path: index.html
+    symbol: class
+    lines: [51, 56]
+    sha256: 7873fe593e9e9b3c0acc05bed762efc685043e1a57a68b5e16efde9c20f4f19a
+    role: renders
+  - id: grid-layout
+    path: assets/site.css
+    symbol: display
+    lines: [25, 33]
+    sha256: 7e9223ca943191b7a761a5ae46a73269862f6152d4e91b734229078a41690f8a
+    role: config
+screens:
+  - route: /
+    file: index.html
+    line: 28
+  - route: /#work
+    file: index.html
+    line: 44
+flows:
+  - name: add a project card
+    steps: ["./dev.sh", "copy one <article class=project> in index.html", "set data-tags, title, year, text", "python3 scripts/check.py"]
+    demo:
+      start: ./dev.sh
+      url: "http://127.0.0.1:5173/#work"
+      action: click the Engineering filter
+      expect: "only cards tagged engineering stay visible"
+services: []
+verify:
+  - python3 scripts/check.py

@@ -1,0 +1,15 @@
+protocol: "1.1"
+kind: repo
+name: starter-portfolio
+summary: Personal portfolio page (dot-field hero, filterable project cards, about, contact) for a fictional designer. Static, no keys.
+repo:
+  url: "https://github.com/Tech-Realm/starter-portfolio"
+  default_branch: main
+run:
+  start: "python3 -m http.server ${PORT} --bind 127.0.0.1"
+  port: 5173
+  health_url: "http://127.0.0.1:${PORT}/"
+  health_timeout: 10
+services: []
+rules: rules.yaml
+private_part: false
