@@ -22,12 +22,12 @@ To deploy, upload the folder as is to any static host (GitHub Pages, Cloudflare 
 
 None. This template calls no paid API, so there is nothing to mock. Contact is a `mailto:` link.
 
-If you add a contact form backed by a service, keep its key on a server (never in this static page) and list the NAME in `.env.example`. Example for a key named `RESEND_API_KEY`:
+If you add a contact form backed by a service, keep its key on a server (never in this static page) and list the NAME in `.env.example`.
 
 To go live, add your own key to your local LogicPacks vault (the value never goes into the repo or a chat):
 
 ```bash
-logicpacks key add RESEND_API_KEY
+logicpacks key add NAME   # NAME = the variable your code reads
 ```
 
 or put it in a local `.env` (copy `.env.example`; `.env` is gitignored). Never paste key values into code, issues or an agent chat.
