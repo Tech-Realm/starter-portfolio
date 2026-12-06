@@ -1,11 +1,14 @@
 {
   "name": "starter-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Personal portfolio page: projects grid, about, contact. No build step.",
+  "type": "module",
+  "description": "Static portfolio with case studies, generated from one data file. No dependencies.",
   "license": "MIT",
   "scripts": {
     "dev": "sh ./dev.sh",
-    "start": "sh ./dev.sh"
+    "start": "sh ./dev.sh",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs"
   }
 }

@@ -1,123 +1,245 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alex Rivera: product designer and front-end engineer</title>
-  <meta name="description" content="Selected work by Alex Rivera, a fictional product designer and front-end engineer. A starter portfolio template.">
-  <meta name="theme-color" content="#121212">
-  <link rel="preload" href="assets/fonts/fraunces-opsz.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/nova.css">
-  <link rel="stylesheet" href="assets/site.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23121212'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23efb548' font-family='Georgia'%3EA%3C/text%3E%3C/svg%3E">
-  <script type="module" src="assets/main.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self' mailto:; base-uri 'none'; object-src 'none'">
+<title>Tove Marlo, designer who codes</title>
+<meta name="description" content="Tove Marlo is a designer who codes. She makes calm interfaces for dense, difficult work: timetables, instruments, ledgers and maps.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ebedea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1124" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tove Marlo">
+<meta property="og:title" content="Tove Marlo, designer who codes">
+<meta property="og:description" content="Tove Marlo is a designer who codes. She makes calm interfaces for dense, difficult work: timetables, instruments, ledgers and maps.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tove Marlo, designer who codes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/boot.js"></script>
+<script type="module" src="assets/main.js"></script>
 </head>
-<body>
-  <header class="nav wrap">
-    <a class="logo" href="#top">Alex Rivera</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<body class="home">
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><symbol id="cv-tidetable" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#2733d9"/><circle cx="292" cy="92" r="46" fill="#ff6a3d"/><path d="M-80 112q20 -3 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-97 131q20 -5.1 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-114 150q20 -7.2 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-131 169q20 -9.3 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-148 188q20 -11.4 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#131a7a" stroke-width="7"/><path d="M-85 207q20 -13.5 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-102 226q20 -15.6 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-119 245q20 -17.7 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-136 264q20 -19.8 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-153 283q20 -21.9 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/><path d="M-90 302q20 -24 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#edefe9" stroke-width="2.4"/></symbol><symbol id="cv-quarry" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#d9d4c7"/><circle cx="50" cy="50" r="42" fill="#1b1c20"/><path d="M100 50a50 50 0 0 1 100 0z" fill="#f3c13a" transform="rotate(270 150 50)"/><path d="M200 0h100v22h-100zM200 39h100v22h-100zM200 78h100v22h-100z" fill="#f3c13a" transform="rotate(270 250 50)"/><rect x="300" y="0" width="100" height="100" fill="#f3c13a"/><path d="M0 100h100v22h-100zM0 139h100v22h-100zM0 178h100v22h-100z" fill="#f3c13a" transform="rotate(180 50 150)"/><path d="M100 100h100v22h-100zM100 139h100v22h-100zM100 178h100v22h-100z" fill="#1b1c20" transform="rotate(270 150 150)"/><path d="M200 150a50 50 0 0 1 100 0z" fill="#2733d9" transform="rotate(180 250 150)"/><path d="M300 150a50 50 0 0 1 100 0z" fill="#f3c13a" transform="rotate(90 350 150)"/><path d="M0 200h100v22h-100zM0 239h100v22h-100zM0 278h100v22h-100z" fill="#f3c13a" transform="rotate(0 50 250)"/><path d="M100 200h100v22h-100zM100 239h100v22h-100zM100 278h100v22h-100z" fill="#2733d9" transform="rotate(0 150 250)"/><circle cx="250" cy="250" r="42" fill="#f3c13a"/><rect x="300" y="200" width="100" height="100" fill="#2733d9"/></symbol><symbol id="cv-lumen-ledger" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#14161f"/><path d="M20 60h360" stroke="#3a3f55" stroke-width="1.5"/><path d="M20 104h360" stroke="#3a3f55" stroke-width="1.5"/><path d="M20 148h360" stroke="#3a3f55" stroke-width="1.5"/><path d="M20 192h360" stroke="#3a3f55" stroke-width="1.5"/><path d="M20 236h360" stroke="#3a3f55" stroke-width="1.5"/><rect x="20" y="188.5" width="18.3" height="91.5" fill="#f2e36b"/><rect x="46.3" y="220.1" width="18.3" height="59.9" fill="#f2e36b"/><rect x="72.6" y="219.3" width="18.3" height="60.7" fill="#f2e36b"/><rect x="98.9" y="247" width="18.3" height="33" fill="#f2e36b"/><rect x="125.1" y="218.4" width="18.3" height="61.6" fill="#f2e36b"/><rect x="151.4" y="213.3" width="18.3" height="66.7" fill="#f2f3ee"/><rect x="177.7" y="226.2" width="18.3" height="53.8" fill="#f2e36b"/><rect x="204" y="199.8" width="18.3" height="80.2" fill="#f2e36b"/><rect x="230.3" y="160.6" width="18.3" height="119.4" fill="#f2e36b"/><rect x="256.6" y="147.9" width="18.3" height="132.1" fill="#f2e36b"/><rect x="282.9" y="151.1" width="18.3" height="128.9" fill="#f2e36b"/><rect x="309.1" y="129" width="18.3" height="151" fill="#f2e36b"/><rect x="335.4" y="122" width="18.3" height="158" fill="#f2e36b"/><rect x="361.7" y="91" width="18.3" height="189" fill="#f2e36b"/><path d="M29.1 156L55.4 178.4L81.7 188.1L108 217.9L134.2 185.7L160.5 190.3L186.8 189.4L213.1 167.3L239.4 136.3L265.7 103.9L292 127.5L318.2 94.3L344.5 90.3L370.8 45" fill="none" stroke="#f2f3ee" stroke-width="2"/></symbol><symbol id="cv-sedge" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#2f5d46"/><path d="M15.3 14.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M43.6 14.5a2.9 2.9 0 1 0 5.8 0a2.9 2.9 0 1 0 -5.8 0M72.1 14.5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0M100.7 14.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0M129.6 14.5a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0 -7.8 0M158.8 14.5a3.7 3.7 0 1 0 7.4 0a3.7 3.7 0 1 0 -7.4 0M188.2 14.5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0 -6.6 0M217.8 14.5a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0M247.5 14.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M276.9 14.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M305.9 14.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M334.9 14.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M363.9 14.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 14.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M14.1 43.5a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0M42.3 43.5a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0M70.6 43.5a4.9 4.9 0 1 0 9.8 0a4.9 4.9 0 1 0 -9.8 0M99.2 43.5a5.3 5.3 0 1 0 10.6 0a5.3 5.3 0 1 0 -10.6 0M128.1 43.5a5.4 5.4 0 1 0 10.8 0a5.4 5.4 0 1 0 -10.8 0M157.3 43.5a5.2 5.2 0 1 0 10.4 0a5.2 5.2 0 1 0 -10.4 0M186.8 43.5a4.7 4.7 0 1 0 9.4 0a4.7 4.7 0 1 0 -9.4 0M216.5 43.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M246.3 43.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M276.3 43.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M305.9 43.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M334.9 43.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M363.9 43.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 43.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M13 72.5a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0M41 72.5a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0M69.2 72.5a6.3 6.3 0 1 0 12.6 0a6.3 6.3 0 1 0 -12.6 0M97.8 72.5a6.7 6.7 0 1 0 13.4 0a6.7 6.7 0 1 0 -13.4 0M126.6 72.5a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0M155.8 72.5a6.7 6.7 0 1 0 13.4 0a6.7 6.7 0 1 0 -13.4 0M185.4 72.5a6.1 6.1 0 1 0 12.2 0a6.1 6.1 0 1 0 -12.2 0M215.2 72.5a5.3 5.3 0 1 0 10.6 0a5.3 5.3 0 1 0 -10.6 0M245.2 72.5a4.3 4.3 0 1 0 8.6 0a4.3 4.3 0 1 0 -8.6 0M275.3 72.5a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0M305.6 72.5a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0M334.9 72.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M363.9 72.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 72.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M11.9 101.5a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0M39.8 101.5a6.7 6.7 0 1 0 13.4 0a6.7 6.7 0 1 0 -13.4 0M67.9 101.5a7.6 7.6 0 1 0 15.2 0a7.6 7.6 0 1 0 -15.2 0M96.3 101.5a8.2 8.2 0 1 0 16.4 0a8.2 8.2 0 1 0 -16.4 0M125.1 101.5a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0M154.4 101.5a8.1 8.1 0 1 0 16.2 0a8.1 8.1 0 1 0 -16.2 0M184.1 101.5a7.4 7.4 0 1 0 14.8 0a7.4 7.4 0 1 0 -14.8 0M214.1 101.5a6.4 6.4 0 1 0 12.8 0a6.4 6.4 0 1 0 -12.8 0M244.2 101.5a5.3 5.3 0 1 0 10.6 0a5.3 5.3 0 1 0 -10.6 0M274.5 101.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M304.8 101.5a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0M334.9 101.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M363.9 101.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 101.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M11.1 130.5a6.4 6.4 0 1 0 12.8 0a6.4 6.4 0 1 0 -12.8 0M38.8 130.5a7.7 7.7 0 1 0 15.4 0a7.7 7.7 0 1 0 -15.4 0M94.9 130.5a9.6 9.6 0 1 0 19.2 0a9.6 9.6 0 1 0 -19.2 0M123.6 130.5a9.9 9.9 0 1 0 19.8 0a9.9 9.9 0 1 0 -19.8 0M153 130.5a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0M213.1 130.5a7.4 7.4 0 1 0 14.8 0a7.4 7.4 0 1 0 -14.8 0M243.4 130.5a6.1 6.1 0 1 0 12.2 0a6.1 6.1 0 1 0 -12.2 0M273.8 130.5a4.7 4.7 0 1 0 9.4 0a4.7 4.7 0 1 0 -9.4 0M304.2 130.5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0 -6.6 0M334.7 130.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M363.9 130.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 130.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M10.6 159.5a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0M65.7 159.5a9.8 9.8 0 1 0 19.6 0a9.8 9.8 0 1 0 -19.6 0M93.6 159.5a10.9 10.9 0 1 0 21.8 0a10.9 10.9 0 1 0 -21.8 0M122.1 159.5a11.4 11.4 0 1 0 22.8 0a11.4 11.4 0 1 0 -22.8 0M151.8 159.5a10.7 10.7 0 1 0 21.4 0a10.7 10.7 0 1 0 -21.4 0M182.1 159.5a9.4 9.4 0 1 0 18.8 0a9.4 9.4 0 1 0 -18.8 0M242.9 159.5a6.6 6.6 0 1 0 13.2 0a6.6 6.6 0 1 0 -13.2 0M273.4 159.5a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0M303.9 159.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0M334.4 159.5a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0 -4.2 0M363.9 159.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 159.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M10.4 188.5a7.1 7.1 0 1 0 14.2 0a7.1 7.1 0 1 0 -14.2 0M65.3 188.5a10.2 10.2 0 1 0 20.4 0a10.2 10.2 0 1 0 -20.4 0M92.8 188.5a11.7 11.7 0 1 0 23.4 0a11.7 11.7 0 1 0 -23.4 0M120.7 188.5a12.8 12.8 0 1 0 25.6 0a12.8 12.8 0 1 0 -25.6 0M151.2 188.5a11.3 11.3 0 1 0 22.6 0a11.3 11.3 0 1 0 -22.6 0M181.7 188.5a9.8 9.8 0 1 0 19.6 0a9.8 9.8 0 1 0 -19.6 0M242.7 188.5a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M273.2 188.5a5.3 5.3 0 1 0 10.6 0a5.3 5.3 0 1 0 -10.6 0M303.7 188.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0M334.2 188.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M363.9 188.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 188.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M10.5 217.5a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M38.1 217.5a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0M65.7 217.5a9.8 9.8 0 1 0 19.6 0a9.8 9.8 0 1 0 -19.6 0M93.5 217.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0M121.9 217.5a11.6 11.6 0 1 0 23.2 0a11.6 11.6 0 1 0 -23.2 0M151.7 217.5a10.8 10.8 0 1 0 21.6 0a10.8 10.8 0 1 0 -21.6 0M182 217.5a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0M212.4 217.5a8.1 8.1 0 1 0 16.2 0a8.1 8.1 0 1 0 -16.2 0M242.9 217.5a6.6 6.6 0 1 0 13.2 0a6.6 6.6 0 1 0 -13.2 0M273.4 217.5a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0M303.8 217.5a3.7 3.7 0 1 0 7.4 0a3.7 3.7 0 1 0 -7.4 0M334.3 217.5a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M363.9 217.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 217.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M11 246.5a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0M38.7 246.5a7.8 7.8 0 1 0 15.6 0a7.8 7.8 0 1 0 -15.6 0M94.7 246.5a9.8 9.8 0 1 0 19.6 0a9.8 9.8 0 1 0 -19.6 0M123.4 246.5a10.1 10.1 0 1 0 20.2 0a10.1 10.1 0 1 0 -20.2 0M152.9 246.5a9.6 9.6 0 1 0 19.2 0a9.6 9.6 0 1 0 -19.2 0M213 246.5a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0M243.4 246.5a6.1 6.1 0 1 0 12.2 0a6.1 6.1 0 1 0 -12.2 0M273.8 246.5a4.7 4.7 0 1 0 9.4 0a4.7 4.7 0 1 0 -9.4 0M304.2 246.5a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0 -6.6 0M334.6 246.5a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0M363.9 246.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 246.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M11.8 275.5a5.7 5.7 0 1 0 11.4 0a5.7 5.7 0 1 0 -11.4 0M39.7 275.5a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0M67.8 275.5a7.7 7.7 0 1 0 15.4 0a7.7 7.7 0 1 0 -15.4 0M96.1 275.5a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0M184 275.5a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0M214 275.5a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0 -13 0M244.1 275.5a5.4 5.4 0 1 0 10.8 0a5.4 5.4 0 1 0 -10.8 0M274.4 275.5a4.1 4.1 0 1 0 8.2 0a4.1 4.1 0 1 0 -8.2 0M304.7 275.5a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0M334.9 275.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M363.9 275.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M392.9 275.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0" fill="#e6ead9"/><path d="M66.7 130.5a8.8 8.8 0 1 0 17.6 0a8.8 8.8 0 1 0 -17.6 0M182.9 130.5a8.6 8.6 0 1 0 17.2 0a8.6 8.6 0 1 0 -17.2 0M38.1 159.5a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0M212.5 159.5a8 8 0 1 0 16 0a8 8 0 1 0 -16 0M37.8 188.5a8.7 8.7 0 1 0 17.4 0a8.7 8.7 0 1 0 -17.4 0M212.2 188.5a8.3 8.3 0 1 0 16.6 0a8.3 8.3 0 1 0 -16.6 0M66.6 246.5a8.9 8.9 0 1 0 17.8 0a8.9 8.9 0 1 0 -17.8 0M182.8 246.5a8.7 8.7 0 1 0 17.4 0a8.7 8.7 0 1 0 -17.4 0M124.9 275.5a8.6 8.6 0 1 0 17.2 0a8.6 8.6 0 1 0 -17.2 0M154.3 275.5a8.2 8.2 0 1 0 16.4 0a8.2 8.2 0 1 0 -16.4 0" fill="#f3b6c8"/></symbol><symbol id="cv-slow-paper" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#f0c8d2"/><rect x="0" y="196" width="400" height="18" fill="#e5482f"/><text class="cv-type" x="-14" y="262" font-size="330" fill="#1b1c20">Sl</text><circle cx="338" cy="58" r="26" fill="#ffffff"/></symbol><symbol id="cv-perigee" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#0f1124"/><path d="M78 178a62 62 0 0 1 124 0z" fill="#272b57"/><circle cx="140" cy="178" r="24" fill="none" stroke="#c9ccff" stroke-width="1.4"/><circle cx="140" cy="178" r="49" fill="none" stroke="#c9ccff" stroke-width="1.4" stroke-dasharray="4 7"/><circle cx="140" cy="178" r="74" fill="none" stroke="#c9ccff" stroke-width="1.4"/><circle cx="140" cy="178" r="99" fill="none" stroke="#c9ccff" stroke-width="1.4"/><circle cx="140" cy="178" r="124" fill="none" stroke="#c9ccff" stroke-width="1.4" stroke-dasharray="7 10"/><circle cx="140" cy="178" r="149" fill="none" stroke="#c9ccff" stroke-width="3"/><circle cx="140" cy="178" r="174" fill="none" stroke="#c9ccff" stroke-width="1.4"/><circle cx="140" cy="178" r="199" fill="none" stroke="#c9ccff" stroke-width="1.4" stroke-dasharray="10 13"/><circle cx="140" cy="178" r="224" fill="none" stroke="#c9ccff" stroke-width="1.4"/><circle cx="140" cy="178" r="249" fill="none" stroke="#c9ccff" stroke-width="1.4"/><circle cx="140" cy="178" r="274" fill="none" stroke="#c9ccff" stroke-width="1.4" stroke-dasharray="13 16"/><ellipse cx="140" cy="178" rx="230" ry="74" fill="none" stroke="#ff6a3d" stroke-width="2.4" transform="rotate(-24 140 178)"/><circle cx="200.2" cy="41.7" r="11" fill="#ff6a3d"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="pill" data-pill>
+  <a class="pill__name" href="./">Tove Marlo</a>
+  <nav class="pill__nav" aria-label="Main">
+    <a href="./#work">Work</a>
+    <a href="./#about">About</a>
+    <a href="./#contact">Contact</a>
+  </nav>
+  <button class="pill__theme" type="button" data-theme-toggle aria-label="Switch colour theme" hidden><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg></button>
+</header>
+<main id="main">
+<section class="hero">
+  <p class="hero__meta"><span>Designer who codes</span><span>Lisbon</span></p>
+  <h1 class="hero__title"><span class="line"><span class="line__in">Calm interfaces</span></span> <span class="line"><span class="line__in">for difficult,</span></span> <span class="line"><span class="line__in">dense work.</span></span></h1>
+  <div class="hero__foot">
+    <p class="hero__intro">I design and build software for people who read timetables, instruments and ledgers all day. Independent since 2019, working with small teams from first sketch to shipped front end.</p>
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="#work"><span>See the work</span></a>
+      <a class="btn" href="#contact"><span>Start a project</span></a>
+    </div>
+    <p class="now"><span class="now__dot" aria-hidden="true"></span>Booking two projects for spring 2027</p>
+  </div>
+  <div class="fan" data-fan>
+    <a class="fan__card" href="work/tidetable.html" data-slug="tidetable" tabindex="-1" aria-label="Tidetable case study"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-tidetable"/></svg></a>
+    <a class="fan__card" href="work/quarry.html" data-slug="quarry" tabindex="-1" aria-label="Quarry case study"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-quarry"/></svg></a>
+    <a class="fan__card" href="work/lumen-ledger.html" data-slug="lumen-ledger" tabindex="-1" aria-label="Lumen Ledger case study"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-lumen-ledger"/></svg></a>
+  </div>
+</section>
+<section class="work" id="work">
+  <header class="sec-head">
+    <h2>Selected work</h2>
+    <p>4 of 6 projects. <a href="#index">See all of them</a></p>
   </header>
-
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <canvas id="field" class="field" aria-hidden="true"></canvas>
-      <div class="hero-copy wrap">
-        <p class="eyebrow rise"><span class="dot" aria-hidden="true"></span>Open to new projects from March 2027</p>
-        <h1 id="hero-title" class="rise d1">I design and build<br>calm software <em>for busy teams.</em></h1>
-        <p class="lede rise d2">Alex Rivera, product designer and front-end engineer. Eight years shaping dashboards, editors and developer tools, from the first sketch to the shipped component.</p>
-        <div class="cta rise d3">
-          <a class="btn primary" href="#work">See selected work</a>
-          <a class="btn" href="#contact">Get in touch</a>
+  <ul class="worklist" data-worklist>
+    <li><a class="row" href="work/tidetable.html" data-slug="tidetable">
+      <span class="row__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-tidetable"/></svg></span>
+      <span class="row__title">Tidetable</span>
+      <span class="row__sum">Ferry timetables for a network of nine islands, readable on a wet phone in one hand.</span>
+      <span class="row__tags">Product, Mobile</span>
+      <span class="row__year">2026</span>
+    </a></li>
+    <li><a class="row" href="work/quarry.html" data-slug="quarry">
+      <span class="row__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-quarry"/></svg></span>
+      <span class="row__title">Quarry</span>
+      <span class="row__sum">A design system for a maker of lab instruments, shared by touch panels and a web console.</span>
+      <span class="row__tags">Design system, Product</span>
+      <span class="row__year">2025</span>
+    </a></li>
+    <li><a class="row" href="work/lumen-ledger.html" data-slug="lumen-ledger">
+      <span class="row__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-lumen-ledger"/></svg></span>
+      <span class="row__title">Lumen Ledger</span>
+      <span class="row__sum">An energy dashboard that tells a housing co-op what it used, what it cost and what to change.</span>
+      <span class="row__tags">Data, Product</span>
+      <span class="row__year">2025</span>
+    </a></li>
+    <li><a class="row" href="work/sedge.html" data-slug="sedge">
+      <span class="row__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-sedge"/></svg></span>
+      <span class="row__title">Sedge</span>
+      <span class="row__sum">An offline survey tool for wetland ecologists who count plants in the rain.</span>
+      <span class="row__tags">Mobile, Data</span>
+      <span class="row__year">2024</span>
+    </a></li>
+  </ul>
+  <div class="preview" data-preview aria-hidden="true">
+    <svg data-slug="tidetable" class="cover preview__item" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-tidetable"/></svg>
+    <svg data-slug="quarry" class="cover preview__item" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-quarry"/></svg>
+    <svg data-slug="lumen-ledger" class="cover preview__item" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-lumen-ledger"/></svg>
+    <svg data-slug="sedge" class="cover preview__item" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-sedge"/></svg>
+  </div>
+</section>
+<div class="marquee" data-marquee>
+  <div class="marquee__track">
+    <ul><li>Data-dense interfaces</li><li>Design systems</li><li>Front-end builds</li><li>Prototypes in code</li><li>Tables people can read</li><li>Accessibility reviews</li></ul>
+    <ul aria-hidden="true"><li>Data-dense interfaces</li><li>Design systems</li><li>Front-end builds</li><li>Prototypes in code</li><li>Tables people can read</li><li>Accessibility reviews</li></ul>
+  </div>
+</div>
+<section class="index" id="index">
+  <header class="sec-head">
+    <h2>All work</h2>
+    <div class="filters" role="group" aria-label="Filter projects by tag" data-filters>
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>6</span></button>
+      <button type="button" class="chip" data-filter="product" aria-pressed="false">Product <span>4</span></button>
+      <button type="button" class="chip" data-filter="mobile" aria-pressed="false">Mobile <span>2</span></button>
+      <button type="button" class="chip" data-filter="design-system" aria-pressed="false">Design system <span>2</span></button>
+      <button type="button" class="chip" data-filter="data" aria-pressed="false">Data <span>3</span></button>
+      <button type="button" class="chip" data-filter="editorial" aria-pressed="false">Editorial <span>1</span></button>
+    </div>
+  </header>
+  <ul class="grid" data-grid>
+    <li data-tags="product mobile"><a class="card" href="work/tidetable.html" data-slug="tidetable">
+      <span class="card__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-tidetable"/></svg></span>
+      <span class="card__title">Tidetable</span>
+      <span class="card__meta">Product, Mobile, 2026</span>
+    </a></li>
+    <li data-tags="design-system product"><a class="card" href="work/quarry.html" data-slug="quarry">
+      <span class="card__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-quarry"/></svg></span>
+      <span class="card__title">Quarry</span>
+      <span class="card__meta">Design system, Product, 2025</span>
+    </a></li>
+    <li data-tags="data product"><a class="card" href="work/lumen-ledger.html" data-slug="lumen-ledger">
+      <span class="card__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-lumen-ledger"/></svg></span>
+      <span class="card__title">Lumen Ledger</span>
+      <span class="card__meta">Data, Product, 2025</span>
+    </a></li>
+    <li data-tags="mobile data"><a class="card" href="work/sedge.html" data-slug="sedge">
+      <span class="card__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-sedge"/></svg></span>
+      <span class="card__title">Sedge</span>
+      <span class="card__meta">Mobile, Data, 2024</span>
+    </a></li>
+    <li data-tags="editorial design-system"><a class="card" href="work/slow-paper.html" data-slug="slow-paper">
+      <span class="card__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-slow-paper"/></svg></span>
+      <span class="card__title">Slow Paper</span>
+      <span class="card__meta">Editorial, Design system, 2024</span>
+    </a></li>
+    <li data-tags="data product"><a class="card" href="work/perigee.html" data-slug="perigee">
+      <span class="card__cover"><svg class="cover" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#cv-perigee"/></svg></span>
+      <span class="card__title">Perigee</span>
+      <span class="card__meta">Data, Product, 2023</span>
+    </a></li>
+  </ul>
+  <p class="vh" role="status" data-filter-status></p>
+</section>
+<section class="about" id="about">
+  <div class="about__curtain" aria-hidden="true"></div>
+  <h2 class="about__statement" data-lines>Fifteen years of making busy screens behave.</h2>
+  <div class="about__cols">
+    <div class="about__bio">
+      <p>I trained as a typographer and learned to program because the developers kept moving my tables. I still think most interface problems are typesetting problems: too much on the page, in the wrong order, at the wrong size.</p>
+      <p>I work alone or inside a small team, usually for three to six months. I draw, I prototype in the browser and I write the production front end, so nothing is lost between the design and the thing people use.</p>
+    </div>
+    <p class="now now--about"><span class="now__dot" aria-hidden="true"></span>Booking two projects for spring 2027</p>
+  </div>
+  <div class="about__block">
+    <h3>What I do</h3>
+    <ul class="caps">
+      <li><strong>Interface design</strong><span>Flows, screens and states for tools with a lot of data and not much room.</span></li>
+      <li><strong>Design systems</strong><span>Tokens, patterns and documentation that teams keep using after I leave.</span></li>
+      <li><strong>Front-end builds</strong><span>Semantic HTML, modern CSS and small, careful JavaScript. Fast on old phones.</span></li>
+      <li><strong>Research on site</strong><span>Time with the people who do the work, where they do it.</span></li>
+    </ul>
+  </div>
+  <div class="about__block">
+    <h3>Experience</h3>
+    <ol class="timeline">
+      <li><span class="timeline__years">2019 to now</span><strong>Independent designer and developer</strong><span class="timeline__place">Lisbon and remote</span></li>
+      <li><span class="timeline__years">2016 to 2019</span><strong>Design lead, operations tools</strong><span class="timeline__place">A logistics company (fictional), Rotterdam</span></li>
+      <li><span class="timeline__years">2013 to 2016</span><strong>Interface designer</strong><span class="timeline__place">A mapping studio (fictional), Copenhagen</span></li>
+      <li><span class="timeline__years">2011 to 2013</span><strong>Typesetter</strong><span class="timeline__place">A book publisher (fictional), Gothenburg</span></li>
+    </ol>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="contact__lead">
+    <h2 data-lines>Tell me about the difficult screen.</h2>
+    <p>A paragraph is plenty. I reply within two working days, and I say so when I am not the right person.</p>
+    <p class="contact__direct">Or write to <a href="mailto:tove@example.com">tove@example.com</a></p>
+  </div>
+  <div class="contact__panel">
+    <form class="form" data-contact data-to="tove@example.com" action="mailto:tove@example.com" method="post" enctype="text/plain">
+      <div class="field">
+        <label for="c-name">Your name</label>
+        <input id="c-name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="c-name-err">
+        <p class="field__err" id="c-name-err" data-err="name" hidden></p>
+      </div>
+      <div class="field">
+        <label for="c-email">Email address</label>
+        <input id="c-email" name="email" type="email" autocomplete="email" required maxlength="120" inputmode="email" aria-describedby="c-email-err">
+        <p class="field__err" id="c-email-err" data-err="email" hidden></p>
+      </div>
+      <fieldset class="field field--wide">
+        <legend>What is it about?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="topic" value="A new product" checked><span>A new product</span></label>
+          <label class="choice"><input type="radio" name="topic" value="A design system"><span>A design system</span></label>
+          <label class="choice"><input type="radio" name="topic" value="A front-end build"><span>A front-end build</span></label>
+          <label class="choice"><input type="radio" name="topic" value="Something else"><span>Something else</span></label>
         </div>
+      </fieldset>
+      <div class="field field--wide">
+        <label for="c-message">The difficult screen, in a few sentences</label>
+        <textarea id="c-message" name="message" rows="5" required maxlength="2000" aria-describedby="c-message-err"></textarea>
+        <p class="field__err" id="c-message-err" data-err="message" hidden></p>
       </div>
-    </section>
-
-    <section id="work" class="work wrap" aria-labelledby="w-title">
-      <div class="head">
-        <p class="eyebrow">Selected work</p>
-        <h2 id="w-title">Six projects, 2019 to 2026</h2>
+      <div class="form__foot field--wide">
+        <button class="btn btn--solid" type="submit"><span>Send message</span></button>
+        <p class="form__hint" data-form-hint>Without JavaScript this opens your email app.</p>
       </div>
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button class="chip on" data-filter="all" aria-pressed="true">All</button>
-        <button class="chip" data-filter="design" aria-pressed="false">Design</button>
-        <button class="chip" data-filter="engineering" aria-pressed="false">Engineering</button>
+    </form>
+    <div class="sent" data-sent hidden tabindex="-1">
+      <h3 data-sent-title>Message ready</h3>
+      <p data-sent-text></p>
+      <pre class="sent__payload" data-sent-payload tabindex="0" aria-label="Message payload"></pre>
+      <div class="sent__actions">
+        <a class="btn btn--solid" data-sent-mail href="mailto:tove@example.com"><span>Send it by email</span></a>
+        <button class="btn" type="button" data-sent-again><span>Write another</span></button>
       </div>
-      <div class="grid" id="projects">
-        <article class="project reveal" data-tags="design engineering">
-          <a href="#contact" class="thumb t-dash" aria-label="Ledgerline case study"><span class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></span></a>
-          <div class="meta"><h3>Ledgerline</h3><p class="mono">2026</p></div>
-          <p class="muted">A finance dashboard that answers the three questions CFOs ask every Monday, on one screen.</p>
-          <p class="tags mono">Product design &middot; React &middot; Charts</p>
-        </article>
-        <article class="project reveal" data-tags="design">
-          <a href="#contact" class="thumb t-editor" aria-label="Margin case study"><span class="lines"><i></i><i></i><i></i><i class="a"></i><i></i></span></a>
-          <div class="meta"><h3>Margin</h3><p class="mono">2025</p></div>
-          <p class="muted">A writing app for long reports with comments that stay out of the way until you need them.</p>
-          <p class="tags mono">Product design &middot; Prototyping</p>
-        </article>
-        <article class="project reveal" data-tags="engineering">
-          <a href="#contact" class="thumb t-term" aria-label="Pier CLI case study"><span class="term mono">$ pier deploy<br><b>&#10003;</b> built in 4.2s<br><b>&#10003;</b> live at :443</span></a>
-          <div class="meta"><h3>Pier CLI</h3><p class="mono">2024</p></div>
-          <p class="muted">A deploy tool that prints exactly one useful line per step. Cut onboarding time from a day to an hour.</p>
-          <p class="tags mono">Engineering &middot; Node &middot; DX</p>
-        </article>
-        <article class="project reveal" data-tags="design engineering">
-          <a href="#contact" class="thumb t-grid" aria-label="Tessera case study"><span class="cells"><i></i><i></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></a>
-          <div class="meta"><h3>Tessera</h3><p class="mono">2023</p></div>
-          <p class="muted">A design system of 48 components with one set of tokens shared by web, iOS and Android.</p>
-          <p class="tags mono">Design systems &middot; Tokens</p>
-        </article>
-        <article class="project reveal" data-tags="design">
-          <a href="#contact" class="thumb t-map" aria-label="Wayfare case study"><span class="route"></span></a>
-          <div class="meta"><h3>Wayfare</h3><p class="mono">2021</p></div>
-          <p class="muted">Trip planning for field teams, built for one hand and a weak signal.</p>
-          <p class="tags mono">Mobile &middot; Research</p>
-        </article>
-        <article class="project reveal" data-tags="engineering">
-          <a href="#contact" class="thumb t-wave" aria-label="Hum case study"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></a>
-          <div class="meta"><h3>Hum</h3><p class="mono">2019</p></div>
-          <p class="muted">A browser audio recorder with live levels and zero-upload transcription.</p>
-          <p class="tags mono">Engineering &middot; Web Audio</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="about" class="about wrap" aria-labelledby="a-title">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2 id="a-title">Design that ships, code that reads well.</h2>
-      </div>
-      <div class="about-body">
-        <p>I work where product design meets front-end engineering. I like small teams, clear problems and software that feels quiet: fast to load, obvious to use, easy to change.</p>
-        <p class="muted">Before going independent I led design for a developer-tools company and built its component library. Today I help teams take one hard screen from messy to calm, usually in four to six weeks.</p>
-        <dl class="facts">
-          <div><dt class="mono">Based in</dt><dd>Lisbon, working remotely</dd></div>
-          <div><dt class="mono">Tools</dt><dd>Figma, React, TypeScript, CSS</dd></div>
-          <div><dt class="mono">Good at</dt><dd>Dashboards, editors, design systems</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section id="contact" class="contact wrap reveal" aria-labelledby="c-title">
-      <p class="eyebrow">Contact</p>
-      <h2 id="c-title">Have a screen that needs to feel calmer?</h2>
-      <p class="muted">Tell me about it in a few lines. I reply within two working days.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:hello@example.com">hello@example.com</a>
-        <button class="btn" id="copy" type="button">Copy email</button>
-      </div>
-      <p id="copy-msg" class="fine mono" role="status" aria-live="polite"></p>
-    </section>
-  </main>
-
-  <footer class="foot wrap">
-    <p class="mono muted">&copy; 2026 Alex Rivera (fictional person, placeholder content)</p>
-    <p class="mono muted">Built from <a href="https://github.com/Tech-Realm/starter-portfolio">starter-portfolio</a></p>
-  </footer>
+    </div>
+  </div>
+</section>
+</main>
+<div class="dither" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<footer class="dock">
+  <div class="dock__top">
+    <p class="dock__line">Booking two projects for spring 2027. <a href="mailto:tove@example.com">tove@example.com</a></p>
+    <ul class="dock__links">
+      <li><a href="mailto:tove@example.com">Email</a></li>
+      <li><a href="https://example.com/tove/code" rel="noopener">Code</a></li>
+      <li><a href="https://example.com/tove/notes" rel="noopener">Notes</a></li>
+      <li><a href="https://example.com/tove/photos" rel="noopener">Photos</a></li>
+    </ul>
+    <p class="dock__note">Sample content. Tove Marlo, her clients and every figure on this site are invented for the template.</p>
+  </div>
+  <svg class="dock__mark" viewBox="0 0 360 62" aria-hidden="true" focusable="false"><text x="0" y="70" textLength="360" lengthAdjust="spacingAndGlyphs">Tove Marlo</text></svg>
+</footer>
 </body>
 </html>
