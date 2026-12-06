@@ -1,106 +1,107 @@
 ---
 name: make-it-look-great
-description: Restyle or extend the starter-portfolio page (project cards, about, contact) in the NovaMotion look: near-black, Fraunces headlines, Geist UI, one amber accent, dot-field hero. Use before changing index.html or assets/, e.g. when adding your own projects.
+description: Restyle or extend the starter-portfolio site (home page, case studies, contact form) in its own look: cool paper, condensed Bricolage Grotesque headlines, Newsreader prose, one ultramarine accent, generated SVG covers, restrained motion. Use before changing content.js, assets/render.js or assets/site.css, e.g. when adding your own projects or a new section.
 ---
 # Make it look great (starter-portfolio)
 
-Use this when you restyle, extend or add a screen to this app. Follow the rules below exactly; they keep every screen in one
-visual language (dark, calm, one warm accent, serif headlines) and keep the page fast on a phone.
+Use this when you restyle, extend or add a page to this site. The rules below keep every page in one visual language
+(light, editorial, very large condensed type, one blue accent) and keep it fast on a phone.
 
-## Where the look lives
+## How the site is put together
 
-- `assets/nova.css` lines 26-39: colour tokens, fonts, easing, buttons, cards.
-- `assets/site.css`: hero, the projects grid (lines 25-33), CSS-drawn thumbnails, about, contact, breakpoints (900 px, 560 px).
-- `assets/main.js`: dot field mount, scroll reveals, `filterProjects`, copy email.
-- `index.html`: hero from line 28, the projects grid from line 50.
+- `content.js` is the only place words and data live. `node scripts/build.mjs` writes every HTML file from it.
+  Never edit `index.html`, `project.html`, `404.html` or `work/*.html` by hand.
+- `assets/render.js`: the templates (`homePage`, `projectMain`, `head`, `header`, `footer`) and the cover drawings (`art`).
+- `assets/site.css`: tokens first, then one block per section, then a single motion block at the end.
+- `assets/main.js`: one small `init…` function per behaviour. `assets/contact.js`: form logic with no DOM, so it can be tested.
 
-Run it first and look at it: `./dev.sh` (no keys needed), then open http://127.0.0.1:5173. Check 1440 px wide and 390 px wide.
+Run it and look before you change anything: `./dev.sh`, then http://127.0.0.1:5330 at 390 px and 1440 px, in light and dark.
 
-## Colour (use the tokens, never new hex values)
+## Colour (use the tokens, never new hex values in the CSS)
 
-| token | value | use |
-|---|---|---|
-| `--bg` | `#121212` | page background |
-| `--panel` | `#1b1b1b` | cards, panels, inputs on hover |
-| `--line` | `#2c2c2c` | 1 px borders and dividers |
-| `--ink` | `#ececea` | body text and headlines |
-| `--muted` | `#a3a3a1` | secondary text, labels |
-| `--accent` | `#efb548` | ONE warm accent: the primary button, the one number or word that matters, focus rings |
+| token | light | dark | use |
+|---|---|---|---|
+| `--paper` | `#ebedea` | `#0f1124` | page background: a cool grey-green paper, deep ink-navy at night |
+| `--raised` | `#f6f7f4` | `#181b36` | the header pill and the form panel |
+| `--ink` | `#11131a` | `#e7e9e4` | text, outlines, pressed chips |
+| `--muted` | `#555a63` | `#a4a9bf` | secondary text |
+| `--line` | `#c6cac7` | `#2c3054` | 1 px rules and borders |
+| `--accent` | `#2733d9` | `#969fff` | the ONE accent: primary button, the marquee band, focus rings, link hover |
+| `--dock` / `--on-dock` | ink / paper | `#181b36` / ink | the about panel and the footer |
 
-- One accent per view. If two things are amber, one of them is wrong.
-- No gradients on text, no glows, no drop shadows heavier than a 1 px line. Depth comes from `--panel` on `--bg`.
-- Status colours are allowed only inside small badges (mock = amber, live = green).
+- One accent. The marquee band is the only large area of it; everywhere else it is a button, a dot or a focus ring.
+- No gradients, no shadows, no glass. Depth comes from `--raised` on `--paper` and from the ink panels.
+- Colour beyond the tokens lives only inside project covers: each project sets four colours in its `art` field in `content.js`.
+- Both themes are defined twice in the CSS (system preference and the `data-theme` attribute). Change both blocks together.
 
 ## Type
 
-- Headlines: **Fraunces** (`var(--display)`), weight 400-600, letter-spacing -0.02em, line-height 1.05. Big: `clamp(2.6rem, 7vw, 5.2rem)` for h1.
-- UI and body: **Geist** (`var(--sans)`), 15-17 px, line-height 1.55. Labels, numbers, code, eyebrows: **Geist Mono** (`var(--mono)`), 11-13 px, uppercase with 0.12em tracking for eyebrows.
-- Fonts are self-hosted woff2 from the OFL `@fontsource-variable` packages in `assets/fonts/`, with `font-display: swap`. Never add a Google Fonts link or a second font family.
-- Line length 45-75 characters for paragraphs (`max-width: 60ch`).
+- Headlines and interface: **Bricolage Grotesque**, a variable font with width and weight axes. Display sizes are set
+  condensed and heavy: `font-stretch: 75%`, weight 650 to 700, line-height 0.86 to 0.95, letter-spacing -0.03em to -0.04em.
+  Interface text is the same family at normal width, weight 400 to 550, 15 to 16 px.
+- Prose (intro, summaries, bio, case-study text): **Newsreader**, 400, 18 to 23 px, line-height 1.45 to 1.5, at most 40rem wide.
+- Scale: hero `min(16vw, 11.5rem)` on phones and `min(10.9vw, 19.5vh, 13rem)` from 900 px; case title up to 15rem;
+  section headings `clamp(2.2rem, 5vw, 4rem)`. Big type is the design. Do not shrink it to fit more in.
+- Sentence case everywhere. No all-caps labels, no letter-spaced eyebrows, no monospace except the JSON payload in the form.
+- Two font files, self-hosted in `assets/fonts/` and preloaded. Never add a font link or a third family.
 
-## Composition: one asset carries the page, the UI is the hero
+## Composition
 
-- Each view has ONE thing that carries it: the projects grid; the hero headline over the dot field only introduces it. Everything else is quiet text on dark.
-- No stock photos, no illustration packs, no icon soup. If you need an image, use a real capture of the app.
-- Generous space: sections at least 96 px apart on desktop, 64 px on mobile. Align to one 1120 px column.
+- Full-width pages with one side padding, `--pad`. Text hangs from the left edge. On wide screens secondary columns
+  start at 25% (about text, case-study sections), which leaves a deliberate empty margin.
+- The headline carries each view; the generated covers are the only imagery. No stock photos, no icon sets, no logos.
+- Covers and figures are drawn by `art()` from six kinds (`wave`, `blocks`, `bars`, `dots`, `type`, `rings`).
+  A new kind is one function that returns SVG shapes for a 400 by 300 box using only the project's four colours.
+- Corner radius follows size: 6 to 10 px on covers, 16 px on the form panel, full pills for buttons, chips and the header.
+- Structure carries meaning: numbers appear only on the approach steps (a real sequence) and rules only between list rows.
 
-## Motion explains, it does not decorate
+## Motion (the patterns, and the rules they follow)
 
-- Entrances: elements rise 14 px and fade in once, `0.8s cubic-bezier(0.22, 1, 0.36, 1)`, staggered 80 ms (`.rise .d1 .d2 ...`). Nothing loops except the hero field.
-- Background field (if this view has one): canvas 2D dot matrix with slow wave lines, capped at 30 fps, devicePixelRatio capped at 1.5, paused when off-screen (IntersectionObserver) and in hidden tabs (visibilitychange), one still frame under `prefers-reduced-motion`. Quieter dots behind the headline so it always reads. No video backgrounds, no Lottie, no WebGL for decoration.
-- Hover: border colour or 1 px lift only, 200 ms with the same easing.
-- Every animation must respect `prefers-reduced-motion: reduce`.
+All of it is in the last block of `assets/site.css` plus small functions in `assets/main.js`.
+
+- Opening scene (CSS only, so it plays without JavaScript): the pill drops in, headline lines rise out of masks 90 ms apart,
+  the intro settles, three covers are dealt into a fan. Finished within about 1.5 s.
+- Headings with `data-lines` are split into lines when the fonts are ready and rise once when they scroll in (`initLines`).
+- Selected work: on pointer devices from 900 px, a list whose single preview follows the cursor with easing (`initPreview`);
+  on phones and touch the same markup is a card per project. Keep both working when you change a row.
+- Marquee band (paused while off screen), curtain over the about panel (scroll-driven, only where `animation-timeline` exists),
+  sticky step rail and split-flap result numbers in case studies (`initFlaps`), buttons whose fill slides up, a pill header that
+  hides on scroll down, dither bands into the footer, and cross-page view transitions where the clicked cover grows into the case cover.
+- Rules: animate only `transform` and `opacity`; ease with `var(--ease)`; trigger from IntersectionObserver or a user action;
+  nothing loops except the marquee; every effect has a still state under `prefers-reduced-motion: reduce`; the page must read
+  completely with JavaScript off. Do not add scroll hijacking, parallax or an animation library.
 
 ## Mobile first (390 px)
 
-- Design at 390 px first, then widen. No horizontal scroll at 390 px (`document.documentElement.scrollWidth <= 390`).
-- Tap targets at least 44 px tall. Inputs at least 16 px font so iOS does not zoom.
-- Stack columns below 720 px; keep the primary action visible without scrolling.
+- Design the phone layout first. No horizontal scroll (`document.documentElement.scrollWidth <= 390`).
+- Tap targets at least 44 px. Inputs are 17 px so iOS does not zoom.
+- Hero headline lines come from `hero.lines` in `content.js`: keep each under about 16 characters so no line overflows.
+- The grid is two columns on phones and three from 900 px; the work list is one card per row, then two from 700 px.
 
-## Speed (LCP under 1.5 s on mobile)
+## Speed
 
-- The LCP element is the headline text, not an image. Preload the Fraunces woff2 used by the h1.
-- No render-blocking third-party scripts, no analytics in the template, no web fonts from CDNs.
-- Images: WebP or AVIF, explicit width and height, `loading="lazy"` below the fold.
-- Keep JS for the first view small: about 5 KB of JavaScript as one module; keep it under 15 KB.
-
-## This template
-
-### Project cards (`index.html` from line 51, `assets/site.css` lines 25-33)
-- The projects grid is what carries this page. Three columns at 1440 px, two below 900 px, one below 560 px. Gap 28 px vertical, 20 px horizontal.
-- Each card: a 4:3 thumbnail, then title (Fraunces h3) with the year right-aligned in Geist Mono, one or two lines of muted text (what it did, with one number if you have it), then tags in Geist Mono 11 px.
-- Thumbnails are drawn in CSS in this template (`.t-dash`, `.t-editor` ...), so they cost zero bytes. When you swap in real work, use a real capture as WebP, 1200x900, under 80 KB, `loading="lazy"`, `width`/`height` set, and keep one amber detail at most.
-- Six cards maximum on the home page. Order by strength, not by date.
-- Filters (`filterProjects` in `assets/main.js`) read `data-tags` on each card. Keep the tag list to two or three words; the active chip is ink on dark, not amber.
-
-### Hero
-- Name in the nav in Fraunces; the h1 says what you do for whom in at most ten words, with the "for whom" part in amber.
-- The availability line is the only status colour (green dot). Remove it when you are not available.
-- The dot field calm spot sits left (`calm: { x: 0.32 }`) because the copy is left-aligned.
-
-### About and contact
-- About: one ink paragraph, one muted paragraph, then a facts list (`dl.facts`) with mono labels. No photo is needed; if you add one, it is a single WebP under 60 KB.
-- Contact: one sentence and one primary mailto button. The placeholder address `hello@example.com` must be replaced; never put a phone number in the page.
-- All people, companies and numbers in this template are fictional placeholders (Alex Rivera is not a real person).
-
+- The largest paint is hero text. Measured on a phone profile with 4x CPU throttle: LCP about 1.0 s, CLS 0, about 213 KB first load.
+- Keep it that way: no images above the fold, covers stay inline SVG (reused through one sprite per page), fonts preloaded,
+  one stylesheet, one tiny blocking script (`boot.js`, theme only), everything else a deferred module.
+- If you replace covers with photos: WebP or AVIF, `width` and `height` set, `loading="lazy"` below the fold, under 80 KB each.
+- The Content-Security-Policy allows nothing inline: no `style` attributes, no inline scripts or handlers. `npm test` enforces it.
 
 ## Checklist before you finish
 
-- [ ] Only the six colour tokens are used; one amber accent per view.
-- [ ] Headlines in Fraunces, UI in Geist, numbers and labels in Geist Mono; no new font files or font links.
-- [ ] Entrance rises use `cubic-bezier(0.22, 1, 0.36, 1)` and run once; nothing else loops.
-- [ ] `prefers-reduced-motion: reduce` shows a still page.
-- [ ] 390 px wide: no horizontal scroll, tap targets >= 44 px, primary action above the fold.
-- [ ] Lighthouse mobile: LCP < 1.5 s, CLS < 0.05.
-- [ ] At most six project cards, each with a real outcome line; thumbnails WebP with width/height (or CSS).
-- [ ] Placeholder name, email and quotes replaced with your own, or still clearly marked as placeholders.
-- [ ] `python3 scripts/check.py` prints ok.
-- [ ] No key values anywhere (code, docs, screenshots). Keys are names in `.env.example` only.
+- [ ] Words and data changed in `content.js`, markup in `assets/render.js`, then `node scripts/build.mjs`.
+- [ ] Only the tokens are used in the CSS; one accent per view; both theme blocks updated together.
+- [ ] Display type is condensed Bricolage in sentence case; prose is Newsreader; no new fonts.
+- [ ] New motion uses only transform and opacity, runs once, and is off under reduced motion.
+- [ ] 390 px: no horizontal scroll, tap targets 44 px or more; 1440 px: the 25% column rhythm holds.
+- [ ] Light and dark both checked. Focus rings visible on paper and on the ink panels.
+- [ ] Sample names and numbers replaced, or still clearly marked as sample content in the footer note.
+- [ ] `npm test` passes. No key values anywhere.
 
 ## Verify
 
 ```bash
+node scripts/build.mjs
+npm test
 ./dev.sh &
-python3 scripts/check.py
-curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:5173/
+curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:5330/
 ```

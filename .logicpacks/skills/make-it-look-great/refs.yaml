@@ -2,50 +2,100 @@ version: 1
 kind: project
 code:
   - id: tokens
-    path: assets/nova.css
-    symbol: bg
-    lines: [26, 39]
-    sha256: 6c0719d99d22f90a39fee79585927e5ef9d7ac242269fc25b935a097127532fa
+    path: assets/site.css
+    symbol: paper
+    lines: [20, 40]
+    sha256: f2ece163d159348996f592abeac3f97b7ea32465c782efaf31c0d406f4621f08
     role: config
-  - id: dot-field
-    path: assets/dotfield.js
-    symbol: mountDotField
-    lines: [11, 81]
-    sha256: 524cb3cf5d259b3db61b30045aff8673dd1ac92a3aa2108987f2c906294619b8
+  - id: opening-scene
+    path: assets/site.css
+    symbol: animation
+    lines: [538, 548]
+    sha256: a0f7a1886b9f122ef981e509d93e5a921cbe8fc156b05537d83f8058a3e7dd52
+    role: config
+  - id: cover-art
+    path: assets/render.js
+    symbol: art
+    lines: [137, 141]
+    sha256: 6bd281fecd5e405c9fe08fe08831cb1a589d84e89ca39d85c2db9353043871a3
     role: renders
+  - id: home-page
+    path: assets/render.js
+    symbol: homePage
+    lines: [395, 413]
+    sha256: fff8a2c83594df154a9bf63df864222afa1d497272a2c82e903af13373b9f61b
+    role: renders
+  - id: case-study
+    path: assets/render.js
+    symbol: projectMain
+    lines: [420, 472]
+    sha256: 16fb536cbbfd178dd8e1f429aed865400d5e741ff2687cd40613d204e4eccaf5
+    role: renders
+  - id: work-preview
+    path: assets/main.js
+    symbol: initPreview
+    lines: [49, 93]
+    sha256: b945dfef3fbf290727f067040124977b0c0dfa59afa62524e63dc07f780d8fad
+    role: handler
   - id: project-filter
     path: assets/main.js
-    symbol: filterProjects
-    lines: [21, 32]
-    sha256: 6b285b65f4f9e57f1981fc1ca6bb38b69dc9a9df7d20584b67fab395fd4b4827
+    symbol: initFilter
+    lines: [96, 121]
+    sha256: 91925719aa133343064a19a66912ab04695c318ff93a92f5dbd1cf9593109210
     role: mutates
-  - id: project-card
-    path: index.html
-    symbol: class
-    lines: [51, 56]
-    sha256: 7873fe593e9e9b3c0acc05bed762efc685043e1a57a68b5e16efde9c20f4f19a
-    role: renders
-  - id: grid-layout
-    path: assets/site.css
-    symbol: display
-    lines: [25, 33]
-    sha256: 7e9223ca943191b7a761a5ae46a73269862f6152d4e91b734229078a41690f8a
+  - id: form-validate
+    path: assets/contact.js
+    symbol: validate
+    lines: [12, 28]
+    sha256: 64959896e1e751a8fdb50b6f9d1d763e10db2dcfbcd39413ac7e07b09facd789
+    role: handler
+  - id: form-endpoint
+    path: assets/contact.js
+    symbol: ENDPOINT
+    lines: [7, 7]
+    sha256: bc36914eecf6ed1944270041a9e82ab5f760ddaa6f3c51c06ebcaa112541ba24
     role: config
+  - id: build-outputs
+    path: scripts/build.mjs
+    symbol: outputs
+    lines: [13, 32]
+    sha256: 9b4a3a13d6c9a6a6221fb2abce59bac584ad79b5730052282091ab323d9d6a37
+    role: other
+  - id: site-checks
+    path: scripts/test.mjs
+    symbol: check
+    lines: [13, 22]
+    sha256: 9a3a4e4cd7a88536a456da38dc008450a11d33c7cc476a3cfe04c2dec83b7acb
+    role: test
 screens:
   - route: /
     file: index.html
-    line: 28
+    line: 41
   - route: /#work
     file: index.html
-    line: 44
+    line: 58
+  - route: /#contact
+    file: index.html
+    line: 181
+  - route: /work/tidetable.html
+    file: work/tidetable.html
+    line: 41
 flows:
-  - name: add a project card
-    steps: ["./dev.sh", "copy one <article class=project> in index.html", "set data-tags, title, year, text", "python3 scripts/check.py"]
+  - name: add a project
+    steps: ["./dev.sh", "add an entry to projects in content.js (copy one, change slug, title, art and the case-study fields)", "node scripts/build.mjs", "npm test"]
     demo:
       start: ./dev.sh
-      url: "http://127.0.0.1:5173/#work"
-      action: click the Engineering filter
-      expect: "only cards tagged engineering stay visible"
+      url: "http://127.0.0.1:5330/#index"
+      action: click the Data filter
+      expect: "only the projects tagged Data stay in the grid, and each card opens its case study"
+  - name: send a message in demo mode
+    steps: ["./dev.sh", "fill name, email and a message of 20 characters or more", "press Send message"]
+    demo:
+      start: ./dev.sh
+      url: "http://127.0.0.1:5330/#contact"
+      action: submit the filled form
+      expect: "a Message ready panel shows the JSON payload and a Send it by email link; no request is made"
 services: []
 verify:
-  - python3 scripts/check.py
+  - node scripts/build.mjs --check
+  - node scripts/test.mjs
