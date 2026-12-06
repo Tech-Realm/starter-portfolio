@@ -6,7 +6,7 @@ A portfolio site for a designer or developer: a staged hero, a hoverable list of
 
 Every page is generated from one file, `content.js`. The person in it (Tove Marlo), her clients and her numbers are invented sample content.
 
-Live demo: <DEMO_URL>
+Live demo: https://portfolio.demo.logicpacks.io/
 
 ![starter-portfolio on a desktop](docs/screenshot.png)
 
